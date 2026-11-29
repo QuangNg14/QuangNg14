@@ -12,6 +12,14 @@ I'm a software engineer at Microsoft and **Lead Engineer, VPS Atlas**. At Micros
 - [Eval Workbench](https://github.com/QuangNg14/eval-workbench): A blind ballot compares frozen responses case by case. The five-case demo shows a saved vote surviving a new browser session, a regression, and an abstention. The votes are scripted, not human preference scores. [Download captioned walkthrough (2:18, MP4)](https://raw.githubusercontent.com/QuangNg14/eval-workbench/main/docs/browser-ballot.mp4).
 - [When a full scan beats an index](https://github.com/QuangNg14/posting-list-lab/blob/main/docs/when-a-full-scan-beats-an-index.md): My C++ search benchmark returned the same ranked hits and scores either way. Rare terms favored the index; for a term present in all 12,000 documents, the full scan was faster.
 
+### Earlier highlights
+
+- [Hatch](https://hatch.riceapps.org/): Rice University's student-built course scheduler, deployed for 500+ students. As co-president of Rice Apps, I led a team of 9 that added a four-year degree planner and course evaluations.
+- **NextStep:** At Rice Apps (2020–2021), our team built a COVID-19 SMS resource bot that served 2,000+ users at Texas Children's Hospital.
+- **SLB engineering culture game:** In my Rice senior design capstone, an apprenticeship with SLB leaders and engineers, I was tech lead and backend developer for a game designed for engineers to play during the workday and before meetings, built around team culture and environmental awareness. About 40 SLB engineers used it after release.
+- [Pathwise Mentorship website](https://www.thepathwise.org/): I built the site for the mentorship program I co-founded.
+- [Rice CS Club website](https://csclub.rice.edu/): I maintained the club's website as its webmaster.
+
 ### A little about me
 
 - 🎓 I earned a BS in Computer Science at Rice University, with minors in Financial Computation and Modeling and Data Science
