@@ -27,7 +27,6 @@ I'm a software engineer at Microsoft and **Lead Engineer, VPS Atlas**. At Micros
 - 🔭 I’m currently working on helping students in the Vietnamese community to find and achieve their dream internships
 - 👯 I’m looking to collaborate on making a chatbot for resources in finding jobs and graduate schools
 - 💬 Ask me about my journey in software engineering and how to find internships
-- 📫 How to reach me: quangnnguyen.1401@gmail.com
 - ⚡ Fun fact: I love playing League of Legends
 
 ### :zap: GitHub Stats
