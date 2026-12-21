@@ -4,13 +4,15 @@ I'm a software engineer at Microsoft and **Lead Engineer, VPS Atlas**. At Micros
 
 [Portfolio](https://quangng14.github.io/) · [Engineering experience](https://quangng14.github.io/resume/#timeline) · [About VPS](https://vpsusa.org/about)
 
-### Selected projects and writing
+### Active projects and writing
 
 - [Spend Guard](https://github.com/QuangNg14/spend-guard): Spend controls in Go where an approval waits durably in Temporal, a correction posts as a ledger reversal, and a local model reads receipts with tools. On 48 synthetic test receipts, the model plus a deterministic printed-total check, re-scored on the same recordings, reached the correct final state in all 48. The first model run reached 47 or 48, and a rules baseline 30. Everything runs locally.
 - [Quorum KV](https://github.com/QuangNg14/quorum-kv): A Raft key-value store in Go, written from the paper. A checker found no linearizability violations in 500 simulated histories with crashes and partitions, and batching raised 3-node write throughput 7.8x. Measured on one laptop, with process crashes only.
 - [Payout Replay](https://github.com/QuangNg14/payout-replay): A worker can lose its acknowledgement even after a refund commits. In this Go and PostgreSQL experiment, two workers and a retry recorded one $20 refund. The $2 difference between the synthetic ledger and bank report stayed visible.
 - [Eval Workbench](https://github.com/QuangNg14/eval-workbench): A blind ballot compares frozen responses case by case. The five-case demo shows a saved vote surviving a new browser session, a regression, and an abstention. The votes are scripted, not human preference scores. [Download captioned walkthrough (2:18, MP4)](https://raw.githubusercontent.com/QuangNg14/eval-workbench/main/docs/browser-ballot.mp4).
 - [When a full scan beats an index](https://github.com/QuangNg14/posting-list-lab/blob/main/docs/when-a-full-scan-beats-an-index.md): My C++ search benchmark returned the same ranked hits and scores either way. Rare terms favored the index; for a term present in all 12,000 documents, the full scan was faster.
+- [Eventline Forecast](https://github.com/QuangNg14/eventline-forecast): Next-hour demand forecasts in Python, with features limited to what was known at the time. On 720 held-out hours of Seoul bike rentals, ridge regression had a mean absolute error of 172 rentals per hour, against 283 for repeating the same hour from the previous day.
+- [Clause Trace](https://github.com/QuangNg14/clause-trace): Which version of a contract clause applied on a given date? A SQLite ledger returns the exact text, its effective dates, and a source citation. The sample agreements are fictional.
 
 ### Earlier highlights
 
